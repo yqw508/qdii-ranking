@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "run_date": "2026-11-30",
+  "run_date": "2026-12-02",
   "holder_report_date": "2026-06-30",
   "candidate_codes": [
     "000041",
@@ -13,6 +13,7 @@
     "000988",
     "001092",
     "001668",
+    "001691",
     "001984",
     "002379",
     "002891",
@@ -155,6 +156,8 @@
     "028615",
     "028865",
     "029167",
+    "032151",
+    "040018",
     "040021",
     "040046",
     "050025",
@@ -162,9 +165,11 @@
     "096001",
     "100055",
     "100061",
+    "110011",
     "110031",
     "110032",
     "110033",
+    "118001",
     "118002",
     "160140",
     "160416",
@@ -192,6 +197,7 @@
     "270042",
     "320017",
     "377016",
+    "378006",
     "378546",
     "457001",
     "470888",
@@ -261,8 +267,8 @@
       "ranking_list": "us_main"
     },
     {
-      "code": "012920",
-      "name": "易方达全球成长精选混合(QDII)人民币A",
+      "code": "015204",
+      "name": "银华全球新能源车量化优选股票(QDII)A",
       "rank": 10,
       "ranking_list": "us_main"
     },
@@ -273,20 +279,20 @@
       "ranking_list": "global_supplement"
     },
     {
-      "code": "000614",
-      "name": "华安德国(DAX)联接(QDII)A",
-      "rank": 2,
-      "ranking_list": "global_supplement"
-    },
-    {
       "code": "017730",
       "name": "嘉实全球产业升级股票发起式(QDII)A",
-      "rank": 3,
+      "rank": 2,
       "ranking_list": "global_supplement"
     },
     {
       "code": "007280",
       "name": "摩根日本精选股票(QDII)A",
+      "rank": 3,
+      "ranking_list": "global_supplement"
+    },
+    {
+      "code": "000614",
+      "name": "华安德国(DAX)联接(QDII)A",
       "rank": 4,
       "ranking_list": "global_supplement"
     },
@@ -297,9 +303,33 @@
       "ranking_list": "global_supplement"
     },
     {
+      "code": "457001",
+      "name": "国富亚洲机会股票(QDII)A",
+      "rank": 6,
+      "ranking_list": "global_supplement"
+    },
+    {
       "code": "016664",
       "name": "天弘全球高端制造混合(QDII)A",
-      "rank": 6,
+      "rank": 7,
+      "ranking_list": "global_supplement"
+    },
+    {
+      "code": "100055",
+      "name": "富国全球科技互联网股票(QDII)A",
+      "rank": 8,
+      "ranking_list": "global_supplement"
+    },
+    {
+      "code": "019670",
+      "name": "广发港股创新药ETF联接(QDII)A",
+      "rank": 9,
+      "ranking_list": "global_supplement"
+    },
+    {
+      "code": "019155",
+      "name": "易方达全球配置混合(QDII)A(人民币)",
+      "rank": 10,
       "ranking_list": "global_supplement"
     }
   ]

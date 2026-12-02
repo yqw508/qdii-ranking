@@ -114,6 +114,14 @@ def discover_candidates(
                 # An explicit suspension already fails eligibility; blank dates alone
                 # do not establish fundraising status or justify dropping a candidate.
                 purchase = parse_purchase_details(page)
+                # A new fund with an explicit, too-recent inception date fails the
+                # age gate regardless of scale; its page may not publish scale yet.
+                inception = re.search(r"成\s*立\s*日</span>[：:]\s*(\d{4}-\d{2}-\d{2})", page)
+                if (inception
+                        and not is_older_than_years(inception[1], as_of, args.min_age_years)
+                        and not re.search(r"规模</a>：\s*[\d,.]+\s*(?:亿元|万元|元)（\d{4}-\d{2}-\d{2}）", page)):
+                    return {**fund, **purchase, "inception_date": inception[1], "fund_page_url": url,
+                            "_early_exclusion": ("inception_too_recent", "成立未严格超过年限门槛；来源规模未披露")}
                 if purchase["purchase_status"] == "suspended" and re.search(
                     r"成\s*立\s*日</span>[：:]\s*--(?=\s*<)", page
                 ):

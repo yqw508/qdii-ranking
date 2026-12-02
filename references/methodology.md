@@ -371,6 +371,9 @@ Normal-template pages with an explicit suspended purchase state and an explicitl
 field may fail the purchase gate before scale/inception parsing. Keep the state text, unknown values,
 source URL and `purchase_suspended` exclusion in the audit; do not infer a fundraising status or invent
 scale/inception. Open or unknown purchase states and missing inception labels retain blocking parsing.
+A page with an explicit inception date that fails the age gate is excluded as `inception_too_recent`
+before scale parsing, keeping the date and source URL in the audit; older funds with missing required
+fields still block.
 Complete suspended pages retain their details for the independent OTC Nasdaq display list.
 
 `references/ranking-baseline.json` is the last validated continuity snapshot, not proof of deployment.

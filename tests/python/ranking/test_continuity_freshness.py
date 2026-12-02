@@ -215,6 +215,40 @@ class CandidateContinuityTests(unittest.TestCase):
                             discover_candidates(args, client, date(2026, 10, 23), RunMetrics())
                         self.assertEqual('blocked', audit.items['027395']['status'])
 
+    def test_recent_inception_without_scale_is_excluded_by_age_gate(self):
+        # 032151 on 2026-12-01: incepted 2026-11-30, scale still published as "--".
+        new_page = ('规模</a>：--亿元（--）'
+                    '<span class="letterSpace01">成 立 日</span>：2026-11-30</td>'
+                    '交易状态：</span><span>暂停申购</span><span>暂停赎回</span></div>'
+                    'var fundBuyStatus = "6"; var fundIsSale = true;')
+        complete = ('规模</a>：6.23亿元（2026-06-30）'
+                    '成 立 日</span>：2021-03-03'
+                    '交易状态：</span><span>开放申购</span></div>')
+        new_fund = {**self.fund, 'code': '032151', 'name': '招商普盛全球配置(QDII)人民币T'}
+        metadata = {f['code']: f for f in (self.fund, new_fund)}
+        period = HolderPeriod('2026-06-30', 3, '2026_2')
+        for state in ('暂停申购', '开放申购'):
+            with self.subTest(state=state), TemporaryDirectory() as directory:
+                pages = {'032151': new_page.replace('暂停申购', state), '016701': complete}
+                audit = CandidateAudit(date(2026, 12, 1), Path(directory) / 'audit.json')
+                audit.baseline = {'records': []}
+                args = SimpleNamespace(_audit=audit, allow_partial_holder_period=False,
+                                       min_age_years=3, min_scale=None)
+                client = Mock()
+                client.get_text.side_effect = lambda url, **kw: pages[url.rsplit('/', 1)[1][:6]]
+                with patch('qdii_ranking.services.ranking.fetch_fund_metadata', return_value=metadata), \
+                     patch('qdii_ranking.services.ranking.fetch_holder_periods', return_value=[period]), \
+                     patch('qdii_ranking.services.ranking.select_holder_period', return_value=(period, [])), \
+                     patch('qdii_ranking.services.ranking.fetch_holder_rows', return_value=[]):
+                    result = discover_candidates(args, client, date(2026, 12, 1), RunMetrics())
+                self.assertEqual(['016701'], [f['code'] for f in result.preliminary])
+                item = audit.items['032151']
+                self.assertEqual('excluded', item['status'])
+                self.assertEqual('inception_too_recent', item['reason'])
+                event = item['events'][0]
+                self.assertEqual('2026-11-30', event['values']['inception_date'])
+                self.assertEqual(['https://fund.eastmoney.com/032151.html'], event['source_urls'])
+
     def test_added_rerouted_and_ranking_cap_are_traceable(self):
         with TemporaryDirectory() as directory:
             audit = CandidateAudit(date(2026, 10, 8), Path(directory) / 'audit.json')

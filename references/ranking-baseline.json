@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "run_date": "2026-12-04",
+  "run_date": "2026-12-05",
   "holder_report_date": "2026-06-30",
   "candidate_codes": [
     "000041",
@@ -307,14 +307,14 @@
       "ranking_list": "global_supplement"
     },
     {
-      "code": "007280",
-      "name": "摩根日本精选股票(QDII)A",
+      "code": "000614",
+      "name": "华安德国(DAX)联接(QDII)A",
       "rank": 3,
       "ranking_list": "global_supplement"
     },
     {
-      "code": "000614",
-      "name": "华安德国(DAX)联接(QDII)A",
+      "code": "007280",
+      "name": "摩根日本精选股票(QDII)A",
       "rank": 4,
       "ranking_list": "global_supplement"
     },
@@ -331,14 +331,14 @@
       "ranking_list": "global_supplement"
     },
     {
-      "code": "100055",
-      "name": "富国全球科技互联网股票(QDII)A",
+      "code": "016664",
+      "name": "天弘全球高端制造混合(QDII)A",
       "rank": 7,
       "ranking_list": "global_supplement"
     },
     {
-      "code": "016664",
-      "name": "天弘全球高端制造混合(QDII)A",
+      "code": "100055",
+      "name": "富国全球科技互联网股票(QDII)A",
       "rank": 8,
       "ranking_list": "global_supplement"
     },

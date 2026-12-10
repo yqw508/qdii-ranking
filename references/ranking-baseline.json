@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "run_date": "2026-12-07",
+  "run_date": "2026-12-10",
   "holder_report_date": "2026-06-30",
   "candidate_codes": [
     "000041",
@@ -178,6 +178,7 @@
     "030974",
     "031065",
     "031372",
+    "031837",
     "032151",
     "040018",
     "040021",
@@ -277,14 +278,14 @@
       "ranking_list": "us_main"
     },
     {
-      "code": "519981",
-      "name": "长信标普100等权重指数人民币",
+      "code": "006555",
+      "name": "浦银全球智能科技(QDII)A",
       "rank": 8,
       "ranking_list": "us_main"
     },
     {
-      "code": "164212",
-      "name": "天弘全球新能源汽车股票(QDII-LOF)A",
+      "code": "519981",
+      "name": "长信标普100等权重指数人民币",
       "rank": 9,
       "ranking_list": "us_main"
     },
@@ -307,26 +308,26 @@
       "ranking_list": "global_supplement"
     },
     {
-      "code": "000614",
-      "name": "华安德国(DAX)联接(QDII)A",
-      "rank": 3,
-      "ranking_list": "global_supplement"
-    },
-    {
       "code": "007280",
       "name": "摩根日本精选股票(QDII)A",
-      "rank": 4,
-      "ranking_list": "global_supplement"
-    },
-    {
-      "code": "457001",
-      "name": "国富亚洲机会股票(QDII)A",
-      "rank": 5,
+      "rank": 3,
       "ranking_list": "global_supplement"
     },
     {
       "code": "018229",
       "name": "易方达全球优质企业混合(QDII)A(人民币份额)",
+      "rank": 4,
+      "ranking_list": "global_supplement"
+    },
+    {
+      "code": "100055",
+      "name": "富国全球科技互联网股票(QDII)A",
+      "rank": 5,
+      "ranking_list": "global_supplement"
+    },
+    {
+      "code": "019670",
+      "name": "广发港股创新药ETF联接(QDII)A",
       "rank": 6,
       "ranking_list": "global_supplement"
     },
@@ -337,20 +338,20 @@
       "ranking_list": "global_supplement"
     },
     {
-      "code": "100055",
-      "name": "富国全球科技互联网股票(QDII)A",
+      "code": "016970",
+      "name": "华夏恒生生物科技ETF发起式联接(QDII)A",
       "rank": 8,
       "ranking_list": "global_supplement"
     },
     {
-      "code": "019670",
-      "name": "广发港股创新药ETF联接(QDII)A",
+      "code": "019415",
+      "name": "南方港股医药行业混合发起(QDII)A",
       "rank": 9,
       "ranking_list": "global_supplement"
     },
     {
-      "code": "019155",
-      "name": "易方达全球配置混合(QDII)A(人民币)",
+      "code": "018078",
+      "name": "南方恒生生物科技ETF发起联接(QDII)A",
       "rank": 10,
       "ranking_list": "global_supplement"
     }

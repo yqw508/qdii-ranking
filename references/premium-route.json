@@ -8,6 +8,6 @@
     "enableAuth": false,
     "enableSafeDomain": true,
     "enablePathTransmission": true,
-    "qpsPolicy": { "qpsTotal": 20, "qpsPerClient": { "limitBy": "ClientIP", "limitValue": 2 } }
+    "qpsPolicy": { "qpsTotal": 100, "qpsPerClient": { "limitBy": "ClientIP", "limitValue": 2 } }
   }]
 }

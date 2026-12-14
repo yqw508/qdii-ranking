@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "run_date": "2026-12-13",
+  "run_date": "2026-12-14",
   "holder_report_date": "2026-06-30",
   "candidate_codes": [
     "000041",
@@ -289,8 +289,8 @@
       "ranking_list": "us_main"
     },
     {
-      "code": "012920",
-      "name": "易方达全球成长精选混合(QDII)人民币A",
+      "code": "015204",
+      "name": "银华全球新能源车量化优选股票(QDII)A",
       "rank": 10,
       "ranking_list": "us_main"
     },

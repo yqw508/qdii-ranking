@@ -165,6 +165,24 @@ test("partial coverage reports fresh, stale, and current exceptions separately",
   assert.equal(result.publication_decision, "allow_with_stale");
   assert.equal(result.diagnostics.systemic_source_degradation, true);
 });
+test("service accepts status N as a current unlisted exception", async () => {
+  const second = { ...entry, code: "526120", market_id: 1 };
+  const seed = snapshot([entry, second]);
+  const now = time;
+  const service = createService({ snapshot: seed, store: createStore(fakeDb()), now: () => now, log: () => {},
+    refreshImpl: async () => ({
+      quotes: { [entry.code]: { ...quote, checkedAt: new Date(now).toISOString() } },
+      errors: [],
+      unavailable: [{ code: second.code, source: "tencent", source_status: "N", reason: "NOT_LISTED",
+        source_url: "https://gu.qq.com/sh526120", observed_at: new Date(now).toISOString(), source_updated_at: new Date(now).toISOString() }],
+    }) });
+  const result = await service.get(seed.catalog_fingerprint);
+  assert.equal(result.unavailable_count, 1);
+  assert.equal(result.unaccounted_count, 0);
+  assert.equal(result.unavailable_products[0].source_status, "N");
+  assert.equal(result.publication_decision, "allow_with_stale");
+});
+
 test("upstream requests never exceed concurrency three", async () => {
   const catalog = Array.from({ length: 151 }, (_, i) => ({ ...entry, code: String(100000 + i) }));
   let active = 0, max = 0;
@@ -256,6 +274,17 @@ test("a status fetched on a weekend keeps its prior source time and current obse
   assert.equal(result.unavailable[0].source_updated_at, "2026-10-09T01:00:00.000Z");
   assert.equal(result.unavailable[0].observed_at, "2026-10-10T02:00:00.000Z");
   assert.equal(result.unavailable[0].source_status, "U");
+});
+
+test("status N with zero price and turnover is an unlisted exception", () => {
+  const row = structuredClone(fixture.records[0]);
+  row.fields[40] = "N"; row.fields[3] = "0.000"; row.fields[57] = "0.0000"; row.fields[78] = "";
+  const parsed = parseTencent(sampleText([row]), sampleCatalog);
+  assert.equal(parsed.rows.length, 0);
+  assert.deepEqual(parsed.errors, []);
+  assert.equal(parsed.unavailable.length, 1);
+  assert.equal(parsed.unavailable[0].source_status, "N");
+  assert.equal(parsed.unavailable[0].reason, "NOT_LISTED");
 });
 
 test("missing, unknown or future status never explains an absent quote", async () => {

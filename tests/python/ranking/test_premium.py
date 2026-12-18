@@ -374,6 +374,35 @@ class ExchangePremiumTests(unittest.TestCase):
         self.assertTrue(all(item["quote_status"] == "stale" for item in section["records"]))
         self.assertTrue(warnings[0].startswith("场内溢价告警："))
 
+    def test_catalog_change_keeps_per_record_cache(self):
+        class FailingClient:
+            def get_json(self, *_args, **_kwargs):
+                raise ranking.DataError("temporary quote outage")
+
+        sample = sample_exchange_premium("2026-08-20")
+        records = [dict(record) for record in sample["records"]]
+        records[0]["name"] = "旧名称"
+        with TemporaryDirectory() as directory:
+            cache_path = Path(directory) / "exchange-premium.json"
+            ranking.write_json(
+                cache_path,
+                {
+                    "schema_version": ranking.ETF_PREMIUM_CACHE_SCHEMA_VERSION,
+                    "catalog_fingerprint": sample["catalog_fingerprint"],
+                    "records": records,
+                },
+            )
+            section, _warnings = ranking.build_exchange_premium_snapshot(
+                FailingClient(),
+                ranking.DEFAULT_US_EQUITY_ETF_CATALOG,
+                cache_path,
+                date(2026, 8, 20),
+                catalog_fingerprint="b" * 64,
+            )
+        self.assertEqual("stale", section["status"])
+        self.assertEqual(25, section["cache_hit_count"])
+        self.assertNotIn("旧名称", {item["name"] for item in section["records"]})
+
     def test_cold_source_failure_keeps_catalog_with_empty_quotes(self):
         class FailingClient:
             def get_json(self, *_args, **_kwargs):

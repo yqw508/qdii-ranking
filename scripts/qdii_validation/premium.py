@@ -230,7 +230,7 @@ def validate_exchange_premium(section: Any, run_date: date) -> list[dict[str, An
     require(len(set(exception_codes)) == len(exception_codes), 'Duplicate premium exceptions')
     for e in exceptions:
         require(e['code'] in {r['code'] for r in section.get('catalog', [])}, 'Exception outside catalog')
-        require(e['source'] == 'tencent' and e['reason'] == {'U': 'NOT_LISTED', 'D': 'DELISTED', 'S': 'SUSPENDED', 'Z': 'LISTING_SUSPENDED'}.get(e['source_status']), 'Invalid exception evidence')
+        require(e['source'] == 'tencent' and e['reason'] == {'U': 'NOT_LISTED', 'N': 'NOT_LISTED', 'D': 'DELISTED', 'S': 'SUSPENDED', 'Z': 'LISTING_SUSPENDED'}.get(e['source_status']), 'Invalid exception evidence')
         require(urllib.parse.urlparse(e['source_url']).hostname == 'gu.qq.com', 'Invalid exception source')
         from zoneinfo import ZoneInfo
         require(datetime.fromisoformat(e['observed_at'].replace('Z', '+00:00')).astimezone(ZoneInfo('Asia/Shanghai')).date() == run_date, 'Stale exception evidence')

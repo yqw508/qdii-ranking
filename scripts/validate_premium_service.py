@@ -27,7 +27,7 @@ def validate_payload(payload: dict, seed: dict, require_live: bool = False) -> d
     for item in unavailable:
         assert item['code'] in codes
         assert item['source'] == 'tencent'
-        assert item['reason'] == {'U': 'NOT_LISTED', 'D': 'DELISTED', 'S': 'SUSPENDED', 'Z': 'LISTING_SUSPENDED'}.get(item['source_status'])
+        assert item['reason'] == {'U': 'NOT_LISTED', 'N': 'NOT_LISTED', 'D': 'DELISTED', 'S': 'SUSPENDED', 'Z': 'LISTING_SUSPENDED'}.get(item['source_status'])
         assert item['source_url'].startswith('https://gu.qq.com/')
         assert datetime.fromisoformat(item['observed_at'].replace('Z', '+00:00')) <= datetime.now(timezone.utc)
         assert datetime.fromisoformat(item['source_updated_at'].replace('Z', '+00:00')) <= datetime.fromisoformat(item['observed_at'].replace('Z', '+00:00'))

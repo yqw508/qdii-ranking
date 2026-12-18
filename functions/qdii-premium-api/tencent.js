@@ -23,7 +23,9 @@ function parseTencent(text, catalog) {
         if (!f[i]?.trim() || !Number.isFinite(Number(f[i]))) throw new Error(`INVALID_TENCENT_FIELD_${i}`);
         return Number(f[i]);
       };
-      const reason = { U: "NOT_LISTED", D: "DELISTED", S: "SUSPENDED", Z: "LISTING_SUSPENDED" }[f[40]];
+      // N is observed for registered but not-yet-offered ETFs (e.g. sh526120);
+      // it counts as an unlisted exception only with zero price and turnover.
+      const reason = { U: "NOT_LISTED", N: "NOT_LISTED", D: "DELISTED", S: "SUSPENDED", Z: "LISTING_SUSPENDED" }[f[40]];
       if (reason && num(3) === 0 && num(57) === 0) {
         unavailable.push({ code: entry.code, reason, source: "tencent", source_status: f[40],
           source_url: `https://gu.qq.com/${symbol}`, source_updated_at: new Date(iso).toISOString() });

@@ -582,7 +582,6 @@ def _load_exchange_premium_cache(
         not isinstance(payload, dict)
         or payload.get("schema_version") != ETF_PREMIUM_CACHE_SCHEMA_VERSION
         or not isinstance(payload.get("records"), list)
-        or (catalog_fingerprint is not None and payload.get("catalog_fingerprint") != catalog_fingerprint)
     ):
         return {}
     entry_by_code = {entry["code"]: entry for entry in entries}
@@ -591,7 +590,7 @@ def _load_exchange_premium_cache(
         code = str(record.get("code", "")) if isinstance(record, dict) else ""
         entry = entry_by_code.get(code)
         if entry and code not in cached and _cached_exchange_quote_valid(record, entry, as_of):
-            normalized = {**entry, **record}
+            normalized = {**record, **entry}
             normalized.setdefault("reference_value_type", "iopv")
             normalized.setdefault("reference_value_cny", normalized.get("iopv_cny"))
             normalized.setdefault("reference_value_date", None)
@@ -610,8 +609,6 @@ def _load_exchange_premium_cache_state(path: Path, catalog_fingerprint: str | No
     except (OSError, UnicodeDecodeError, json.JSONDecodeError):
         return {}
     if not isinstance(payload, dict):
-        return {}
-    if catalog_fingerprint is not None and payload.get("catalog_fingerprint") != catalog_fingerprint:
         return {}
     return payload
 

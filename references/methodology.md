@@ -200,14 +200,18 @@ Eastmoney records carry the approximately 15-minute delay description.
 
 The complete discovered catalog remains intact even when Tencent explicitly identifies a zero-price,
 zero-turnover product as unlisted, delisted or suspended. These current-day source statuses appear in
-`unavailable_products` with source URL and timestamp, and do not become valid price records. Unknown
-zero prices and missing records are errors. No product-code whitelist is used. The live publication gate
-requires every catalog entry to be covered by a fresh validated quote, a current evidenced exception, or
-a fingerprint-matching cached record. Fresh evidence must include Tencent SH ETF, SZ ETF and LOF samples;
+`unavailable_products` with source URL and timestamp, and do not become valid price records. Tencent
+field 40 status `N` is observed for a registered but not-yet-offered ETF and is treated like `U`
+(unlisted) only when price and turnover are both zero. Unknown zero prices and missing records are
+errors. No product-code whitelist is used. The live publication gate requires every catalog entry to
+be covered by a fresh validated quote, a current evidenced exception, or a validated cached record
+matched by product code. Fresh evidence must include Tencent SH ETF, SZ ETF and LOF samples;
 a single successful quote cannot open the gate. Cached records use the same numeric, timestamp,
 provenance, and premium-formula validators and carry `last_success_at`, `last_checked_at`, `stale_age`,
 and the source failure streak. Coverage, cache metadata, and source diagnostics are committed in the
-same transaction, and a catalog-fingerprint mismatch resets the state to the packaged seed. Three completed CN exchange sessions produce a warning; more than seven
+same transaction. The cache's catalog fingerprint is informational: a changed catalog retains valid
+cached records for unchanged products, validates each record against its current catalog entry, ignores
+removed products, and leaves added products without cache. Three completed CN exchange sessions produce a warning; more than seven
 calendar days, an unknown source date, an unaccounted product, or no fresh evidence blocks publication.
 Displayed premium is the negated source discount rate and must agree with `price / reference - 1`
 within the price-tick tolerance. The daily run caches valid records individually; quote or reference

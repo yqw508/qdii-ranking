@@ -168,7 +168,7 @@ function createService({ snapshot, store, refreshImpl = refresh, now = Date.now,
         last_checked_at: new Date(now()).toISOString(), source_failure_streak: 0 };
       freshCodes.push(code);
     }
-    const reasons = { U: "NOT_LISTED", D: "DELISTED", S: "SUSPENDED", Z: "LISTING_SUSPENDED" };
+    const reasons = { U: "NOT_LISTED", N: "NOT_LISTED", D: "DELISTED", S: "SUSPENDED", Z: "LISTING_SUSPENDED" };
     const validUnavailable = [];
     for (const item of result.unavailable) {
       const observed = Date.parse(item.observed_at || ""), sourceUpdated = Date.parse(item.source_updated_at || "");

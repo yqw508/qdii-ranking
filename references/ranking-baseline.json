@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "run_date": "2026-12-17",
+  "run_date": "2026-12-18",
   "holder_report_date": "2026-06-30",
   "candidate_codes": [
     "000041",
@@ -283,14 +283,14 @@
       "ranking_list": "us_main"
     },
     {
-      "code": "012920",
-      "name": "易方达全球成长精选混合(QDII)人民币A",
+      "code": "519981",
+      "name": "长信标普100等权重指数人民币",
       "rank": 9,
       "ranking_list": "us_main"
     },
     {
-      "code": "017653",
-      "name": "创金合信全球芯片产业股票发起(QDII)A",
+      "code": "015204",
+      "name": "银华全球新能源车量化优选股票(QDII)A",
       "rank": 10,
       "ranking_list": "us_main"
     },

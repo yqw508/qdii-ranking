@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "run_date": "2026-12-22",
+  "run_date": "2026-12-23",
   "holder_report_date": "2026-06-30",
   "candidate_codes": [
     "000041",
@@ -318,14 +318,14 @@
       "ranking_list": "global_supplement"
     },
     {
-      "code": "100055",
-      "name": "富国全球科技互联网股票(QDII)A",
+      "code": "019670",
+      "name": "广发港股创新药ETF联接(QDII)A",
       "rank": 5,
       "ranking_list": "global_supplement"
     },
     {
-      "code": "019670",
-      "name": "广发港股创新药ETF联接(QDII)A",
+      "code": "100055",
+      "name": "富国全球科技互联网股票(QDII)A",
       "rank": 6,
       "ranking_list": "global_supplement"
     },
@@ -348,8 +348,8 @@
       "ranking_list": "global_supplement"
     },
     {
-      "code": "019155",
-      "name": "易方达全球配置混合(QDII)A(人民币)",
+      "code": "019415",
+      "name": "南方港股医药行业混合发起(QDII)A",
       "rank": 10,
       "ranking_list": "global_supplement"
     }

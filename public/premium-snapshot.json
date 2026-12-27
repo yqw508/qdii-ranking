@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T10:59:48+08:00",
-  "run_date": "2026-12-26",
+  "generated_at": "2026-12-27T10:32:49+08:00",
+  "run_date": "2026-12-27",
   "catalog_fingerprint": "aaf0bd0c2e14b36d6f886c738280867e775bf10e16bcf06ab780c8113fda05c0",
   "catalog": [
     {
@@ -1243,7 +1243,7 @@
       "source_status": "N",
       "source_url": "https://gu.qq.com/sh526120",
       "source_updated_at": "2026-12-25T01:00:00.000Z",
-      "observed_at": "2026-12-26T02:59:10.523Z"
+      "observed_at": "2026-12-27T02:32:19.186Z"
     },
     {
       "code": "501226",
@@ -1252,7 +1252,7 @@
       "source_status": "U",
       "source_url": "https://gu.qq.com/sh501226",
       "source_updated_at": "2026-12-25T01:00:00.000Z",
-      "observed_at": "2026-12-26T02:59:10.524Z"
+      "observed_at": "2026-12-27T02:32:19.329Z"
     }
   ],
   "adapter_version": "multi-source-1",
@@ -1281,8 +1281,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:10.527Z",
-      "last_checked_at": "2026-12-26T02:59:10.527Z",
+      "last_success_at": "2026-12-27T02:32:19.331Z",
+      "last_checked_at": "2026-12-27T02:32:19.331Z",
       "quote_source_url": "https://gu.qq.com/sz159509",
       "quote_status": "fresh",
       "stale_age": {
@@ -1336,8 +1336,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:14.190Z",
-      "last_checked_at": "2026-12-26T02:59:14.190Z",
+      "last_success_at": "2026-12-27T02:32:22.765Z",
+      "last_checked_at": "2026-12-27T02:32:22.765Z",
       "quote_source_url": "https://gu.qq.com/sh513100",
       "quote_status": "fresh",
       "stale_age": {
@@ -1391,8 +1391,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:10.533Z",
-      "last_checked_at": "2026-12-26T02:59:10.533Z",
+      "last_success_at": "2026-12-27T02:32:19.338Z",
+      "last_checked_at": "2026-12-27T02:32:19.338Z",
       "quote_source_url": "https://gu.qq.com/sz159941",
       "quote_status": "fresh",
       "stale_age": {
@@ -1446,8 +1446,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:14.182Z",
-      "last_checked_at": "2026-12-26T02:59:14.182Z",
+      "last_success_at": "2026-12-27T02:32:22.764Z",
+      "last_checked_at": "2026-12-27T02:32:22.764Z",
       "quote_source_url": "https://gu.qq.com/sh501225",
       "quote_status": "fresh",
       "stale_age": {
@@ -1501,8 +1501,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:10.531Z",
-      "last_checked_at": "2026-12-26T02:59:10.531Z",
+      "last_success_at": "2026-12-27T02:32:19.335Z",
+      "last_checked_at": "2026-12-27T02:32:19.335Z",
       "quote_source_url": "https://gu.qq.com/sz159696",
       "quote_status": "fresh",
       "stale_age": {
@@ -1556,8 +1556,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:14.193Z",
-      "last_checked_at": "2026-12-26T02:59:14.193Z",
+      "last_success_at": "2026-12-27T02:32:22.767Z",
+      "last_checked_at": "2026-12-27T02:32:22.767Z",
       "quote_source_url": "https://gu.qq.com/sh513300",
       "quote_status": "fresh",
       "stale_age": {
@@ -1611,8 +1611,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:10.526Z",
-      "last_checked_at": "2026-12-26T02:59:10.526Z",
+      "last_success_at": "2026-12-27T02:32:19.331Z",
+      "last_checked_at": "2026-12-27T02:32:19.331Z",
       "quote_source_url": "https://gu.qq.com/sz159501",
       "quote_status": "fresh",
       "stale_age": {
@@ -1630,7 +1630,7 @@
         },
         "measurement_date": null,
         "source_title": "天天基金基金概况：管理费率 + 托管费率 + 销售服务费率",
-        "source_published_date": "2026-12-26",
+        "source_published_date": "2026-12-27",
         "source_url": "https://fundf10.eastmoney.com/jbgk_159501.html"
       },
       "summary_holding_cost": {
@@ -1666,8 +1666,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:10.530Z",
-      "last_checked_at": "2026-12-26T02:59:10.530Z",
+      "last_success_at": "2026-12-27T02:32:19.334Z",
+      "last_checked_at": "2026-12-27T02:32:19.334Z",
       "quote_source_url": "https://gu.qq.com/sz159659",
       "quote_status": "fresh",
       "stale_age": {
@@ -1721,8 +1721,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:14.197Z",
-      "last_checked_at": "2026-12-26T02:59:14.197Z",
+      "last_success_at": "2026-12-27T02:32:22.771Z",
+      "last_checked_at": "2026-12-27T02:32:22.771Z",
       "quote_source_url": "https://gu.qq.com/sh513870",
       "quote_status": "fresh",
       "stale_age": {
@@ -1776,8 +1776,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:10.529Z",
-      "last_checked_at": "2026-12-26T02:59:10.529Z",
+      "last_success_at": "2026-12-27T02:32:19.334Z",
+      "last_checked_at": "2026-12-27T02:32:19.334Z",
       "quote_source_url": "https://gu.qq.com/sz159632",
       "quote_status": "fresh",
       "stale_age": {
@@ -1831,8 +1831,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:14.195Z",
-      "last_checked_at": "2026-12-26T02:59:14.195Z",
+      "last_success_at": "2026-12-27T02:32:22.769Z",
+      "last_checked_at": "2026-12-27T02:32:22.769Z",
       "quote_source_url": "https://gu.qq.com/sh513390",
       "quote_status": "fresh",
       "stale_age": {
@@ -1850,7 +1850,7 @@
         },
         "measurement_date": null,
         "source_title": "天天基金基金概况：管理费率 + 托管费率 + 销售服务费率",
-        "source_published_date": "2026-12-26",
+        "source_published_date": "2026-12-27",
         "source_url": "https://fundf10.eastmoney.com/jbgk_513390.html"
       },
       "summary_holding_cost": {
@@ -1886,8 +1886,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:10.530Z",
-      "last_checked_at": "2026-12-26T02:59:10.530Z",
+      "last_success_at": "2026-12-27T02:32:19.335Z",
+      "last_checked_at": "2026-12-27T02:32:19.335Z",
       "quote_source_url": "https://gu.qq.com/sz159660",
       "quote_status": "fresh",
       "stale_age": {
@@ -1941,8 +1941,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:10.527Z",
-      "last_checked_at": "2026-12-26T02:59:10.527Z",
+      "last_success_at": "2026-12-27T02:32:19.331Z",
+      "last_checked_at": "2026-12-27T02:32:19.331Z",
       "quote_source_url": "https://gu.qq.com/sz159513",
       "quote_status": "fresh",
       "stale_age": {
@@ -1996,8 +1996,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:14.191Z",
-      "last_checked_at": "2026-12-26T02:59:14.191Z",
+      "last_success_at": "2026-12-27T02:32:22.765Z",
+      "last_checked_at": "2026-12-27T02:32:22.765Z",
       "quote_source_url": "https://gu.qq.com/sh513110",
       "quote_status": "fresh",
       "stale_age": {
@@ -2015,7 +2015,7 @@
         },
         "measurement_date": null,
         "source_title": "天天基金基金概况：管理费率 + 托管费率 + 销售服务费率",
-        "source_published_date": "2026-12-26",
+        "source_published_date": "2026-12-27",
         "source_url": "https://fundf10.eastmoney.com/jbgk_513110.html"
       },
       "summary_holding_cost": {
@@ -2051,8 +2051,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:14.193Z",
-      "last_checked_at": "2026-12-26T02:59:14.193Z",
+      "last_success_at": "2026-12-27T02:32:22.767Z",
+      "last_checked_at": "2026-12-27T02:32:22.767Z",
       "quote_source_url": "https://gu.qq.com/sh513290",
       "quote_status": "fresh",
       "stale_age": {
@@ -2106,8 +2106,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:10.529Z",
-      "last_checked_at": "2026-12-26T02:59:10.529Z",
+      "last_success_at": "2026-12-27T02:32:19.333Z",
+      "last_checked_at": "2026-12-27T02:32:19.333Z",
       "quote_source_url": "https://gu.qq.com/sz159612",
       "quote_status": "fresh",
       "stale_age": {
@@ -2161,8 +2161,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:14.195Z",
-      "last_checked_at": "2026-12-26T02:59:14.195Z",
+      "last_success_at": "2026-12-27T02:32:22.769Z",
+      "last_checked_at": "2026-12-27T02:32:22.769Z",
       "quote_source_url": "https://gu.qq.com/sh513500",
       "quote_status": "fresh",
       "stale_age": {
@@ -2180,7 +2180,7 @@
         },
         "measurement_date": null,
         "source_title": "天天基金基金概况：管理费率 + 托管费率 + 销售服务费率",
-        "source_published_date": "2026-12-26",
+        "source_published_date": "2026-12-27",
         "source_url": "https://fundf10.eastmoney.com/jbgk_513500.html"
       },
       "summary_holding_cost": {
@@ -2216,8 +2216,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:10.529Z",
-      "last_checked_at": "2026-12-26T02:59:10.529Z",
+      "last_success_at": "2026-12-27T02:32:19.334Z",
+      "last_checked_at": "2026-12-27T02:32:19.334Z",
       "quote_source_url": "https://gu.qq.com/sz159655",
       "quote_status": "fresh",
       "stale_age": {
@@ -2271,8 +2271,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:12.974Z",
-      "last_checked_at": "2026-12-26T02:59:12.974Z",
+      "last_success_at": "2026-12-27T02:32:21.394Z",
+      "last_checked_at": "2026-12-27T02:32:21.394Z",
       "quote_source_url": "https://gu.qq.com/sz161130",
       "quote_status": "fresh",
       "stale_age": {
@@ -2326,8 +2326,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:14.197Z",
-      "last_checked_at": "2026-12-26T02:59:14.197Z",
+      "last_success_at": "2026-12-27T02:32:22.771Z",
+      "last_checked_at": "2026-12-27T02:32:22.771Z",
       "quote_source_url": "https://gu.qq.com/sh513850",
       "quote_status": "fresh",
       "stale_age": {
@@ -2381,8 +2381,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:10.528Z",
-      "last_checked_at": "2026-12-26T02:59:10.528Z",
+      "last_success_at": "2026-12-27T02:32:19.333Z",
+      "last_checked_at": "2026-12-27T02:32:19.333Z",
       "quote_source_url": "https://gu.qq.com/sz159577",
       "quote_status": "fresh",
       "stale_age": {
@@ -2436,8 +2436,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:14.196Z",
-      "last_checked_at": "2026-12-26T02:59:14.196Z",
+      "last_success_at": "2026-12-27T02:32:22.770Z",
+      "last_checked_at": "2026-12-27T02:32:22.770Z",
       "quote_source_url": "https://gu.qq.com/sh513650",
       "quote_status": "fresh",
       "stale_age": {
@@ -2491,8 +2491,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:12.879Z",
-      "last_checked_at": "2026-12-26T02:59:12.879Z",
+      "last_success_at": "2026-12-27T02:32:21.773Z",
+      "last_checked_at": "2026-12-27T02:32:21.773Z",
       "quote_source_url": "https://gu.qq.com/sz161128",
       "quote_status": "fresh",
       "stale_age": {
@@ -2546,8 +2546,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:14.193Z",
-      "last_checked_at": "2026-12-26T02:59:14.193Z",
+      "last_success_at": "2026-12-27T02:32:22.768Z",
+      "last_checked_at": "2026-12-27T02:32:22.768Z",
       "quote_source_url": "https://gu.qq.com/sh513310",
       "quote_status": "fresh",
       "stale_age": {
@@ -2601,8 +2601,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:12.621Z",
-      "last_checked_at": "2026-12-26T02:59:12.621Z",
+      "last_success_at": "2026-12-27T02:32:21.015Z",
+      "last_checked_at": "2026-12-27T02:32:21.015Z",
       "quote_source_url": "https://gu.qq.com/sz161125",
       "quote_status": "fresh",
       "stale_age": {
@@ -2656,8 +2656,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:14.410Z",
-      "last_checked_at": "2026-12-26T02:59:14.410Z",
+      "last_success_at": "2026-12-27T02:32:22.921Z",
+      "last_checked_at": "2026-12-27T02:32:22.921Z",
       "quote_source_url": "https://gu.qq.com/sh501312",
       "quote_status": "fresh",
       "stale_age": {
@@ -2711,8 +2711,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:10.526Z",
-      "last_checked_at": "2026-12-26T02:59:10.526Z",
+      "last_success_at": "2026-12-27T02:32:19.331Z",
+      "last_checked_at": "2026-12-27T02:32:19.331Z",
       "quote_source_url": "https://gu.qq.com/sz159502",
       "quote_status": "fresh",
       "stale_age": {
@@ -2730,7 +2730,7 @@
         },
         "measurement_date": null,
         "source_title": "天天基金基金概况：管理费率 + 托管费率 + 销售服务费率",
-        "source_published_date": "2026-12-26",
+        "source_published_date": "2026-12-27",
         "source_url": "https://fundf10.eastmoney.com/jbgk_159502.html"
       },
       "summary_holding_cost": {
@@ -2766,8 +2766,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:14.195Z",
-      "last_checked_at": "2026-12-26T02:59:14.195Z",
+      "last_success_at": "2026-12-27T02:32:22.769Z",
+      "last_checked_at": "2026-12-27T02:32:22.769Z",
       "quote_source_url": "https://gu.qq.com/sh513520",
       "quote_status": "fresh",
       "stale_age": {
@@ -2821,8 +2821,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:14.197Z",
-      "last_checked_at": "2026-12-26T02:59:14.197Z",
+      "last_success_at": "2026-12-27T02:32:22.771Z",
+      "last_checked_at": "2026-12-27T02:32:22.771Z",
       "quote_source_url": "https://gu.qq.com/sh513880",
       "quote_status": "fresh",
       "stale_age": {
@@ -2876,8 +2876,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:14.189Z",
-      "last_checked_at": "2026-12-26T02:59:14.189Z",
+      "last_success_at": "2026-12-27T02:32:22.764Z",
+      "last_checked_at": "2026-12-27T02:32:22.764Z",
       "quote_source_url": "https://gu.qq.com/sh513000",
       "quote_status": "fresh",
       "stale_age": {
@@ -2931,8 +2931,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:10.532Z",
-      "last_checked_at": "2026-12-26T02:59:10.532Z",
+      "last_success_at": "2026-12-27T02:32:19.337Z",
+      "last_checked_at": "2026-12-27T02:32:19.337Z",
       "quote_source_url": "https://gu.qq.com/sz159866",
       "quote_status": "fresh",
       "stale_age": {
@@ -2986,8 +2986,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:10.527Z",
-      "last_checked_at": "2026-12-26T02:59:10.527Z",
+      "last_success_at": "2026-12-27T02:32:19.332Z",
+      "last_checked_at": "2026-12-27T02:32:19.332Z",
       "quote_source_url": "https://gu.qq.com/sz159529",
       "quote_status": "fresh",
       "stale_age": {
@@ -3041,8 +3041,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:14.195Z",
-      "last_checked_at": "2026-12-26T02:59:14.195Z",
+      "last_success_at": "2026-12-27T02:32:22.769Z",
+      "last_checked_at": "2026-12-27T02:32:22.769Z",
       "quote_source_url": "https://gu.qq.com/sh513400",
       "quote_status": "fresh",
       "stale_age": {
@@ -3096,8 +3096,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:14.190Z",
-      "last_checked_at": "2026-12-26T02:59:14.190Z",
+      "last_success_at": "2026-12-27T02:32:22.765Z",
+      "last_checked_at": "2026-12-27T02:32:22.765Z",
       "quote_source_url": "https://gu.qq.com/sh513030",
       "quote_status": "fresh",
       "stale_age": {
@@ -3151,8 +3151,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:14.194Z",
-      "last_checked_at": "2026-12-26T02:59:14.194Z",
+      "last_success_at": "2026-12-27T02:32:22.768Z",
+      "last_checked_at": "2026-12-27T02:32:22.768Z",
       "quote_source_url": "https://gu.qq.com/sh513360",
       "quote_status": "fresh",
       "stale_age": {
@@ -3170,7 +3170,7 @@
         },
         "measurement_date": null,
         "source_title": "天天基金基金概况：管理费率 + 托管费率 + 销售服务费率",
-        "source_published_date": "2026-12-26",
+        "source_published_date": "2026-12-27",
         "source_url": "https://fundf10.eastmoney.com/jbgk_513360.html"
       },
       "summary_holding_cost": {
@@ -3206,8 +3206,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:14.194Z",
-      "last_checked_at": "2026-12-26T02:59:14.194Z",
+      "last_success_at": "2026-12-27T02:32:22.768Z",
+      "last_checked_at": "2026-12-27T02:32:22.768Z",
       "quote_source_url": "https://gu.qq.com/sh513350",
       "quote_status": "fresh",
       "stale_age": {
@@ -3261,8 +3261,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:10.528Z",
-      "last_checked_at": "2026-12-26T02:59:10.528Z",
+      "last_success_at": "2026-12-27T02:32:19.333Z",
+      "last_checked_at": "2026-12-27T02:32:19.333Z",
       "quote_source_url": "https://gu.qq.com/sz159561",
       "quote_status": "fresh",
       "stale_age": {
@@ -3280,7 +3280,7 @@
         },
         "measurement_date": null,
         "source_title": "天天基金基金概况：管理费率 + 托管费率 + 销售服务费率",
-        "source_published_date": "2026-12-26",
+        "source_published_date": "2026-12-27",
         "source_url": "https://fundf10.eastmoney.com/jbgk_159561.html"
       },
       "summary_holding_cost": {
@@ -3316,8 +3316,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:14.196Z",
-      "last_checked_at": "2026-12-26T02:59:14.196Z",
+      "last_success_at": "2026-12-27T02:32:22.770Z",
+      "last_checked_at": "2026-12-27T02:32:22.770Z",
       "quote_source_url": "https://gu.qq.com/sh513730",
       "quote_status": "fresh",
       "stale_age": {
@@ -3371,8 +3371,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:14.200Z",
-      "last_checked_at": "2026-12-26T02:59:14.200Z",
+      "last_success_at": "2026-12-27T02:32:22.773Z",
+      "last_checked_at": "2026-12-27T02:32:22.773Z",
       "quote_source_url": "https://gu.qq.com/sh520580",
       "quote_status": "fresh",
       "stale_age": {
@@ -3426,8 +3426,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:14.191Z",
-      "last_checked_at": "2026-12-26T02:59:14.191Z",
+      "last_success_at": "2026-12-27T02:32:22.766Z",
+      "last_checked_at": "2026-12-27T02:32:22.766Z",
       "quote_source_url": "https://gu.qq.com/sh513140",
       "quote_status": "fresh",
       "stale_age": {
@@ -3481,8 +3481,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:14.190Z",
-      "last_checked_at": "2026-12-26T02:59:14.190Z",
+      "last_success_at": "2026-12-27T02:32:22.765Z",
+      "last_checked_at": "2026-12-27T02:32:22.765Z",
       "quote_source_url": "https://gu.qq.com/sh513080",
       "quote_status": "fresh",
       "stale_age": {
@@ -3536,8 +3536,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:12.681Z",
-      "last_checked_at": "2026-12-26T02:59:12.681Z",
+      "last_success_at": "2026-12-27T02:32:21.042Z",
+      "last_checked_at": "2026-12-27T02:32:21.042Z",
       "quote_source_url": "https://gu.qq.com/sz161126",
       "quote_status": "fresh",
       "stale_age": {
@@ -3591,8 +3591,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:14.197Z",
-      "last_checked_at": "2026-12-26T02:59:14.197Z",
+      "last_success_at": "2026-12-27T02:32:22.771Z",
+      "last_checked_at": "2026-12-27T02:32:22.771Z",
       "quote_source_url": "https://gu.qq.com/sh513810",
       "quote_status": "fresh",
       "stale_age": {
@@ -3646,8 +3646,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:10.531Z",
-      "last_checked_at": "2026-12-26T02:59:10.531Z",
+      "last_success_at": "2026-12-27T02:32:19.336Z",
+      "last_checked_at": "2026-12-27T02:32:19.336Z",
       "quote_source_url": "https://gu.qq.com/sz159742",
       "quote_status": "fresh",
       "stale_age": {
@@ -3665,7 +3665,7 @@
         },
         "measurement_date": null,
         "source_title": "天天基金基金概况：管理费率 + 托管费率 + 销售服务费率",
-        "source_published_date": "2026-12-26",
+        "source_published_date": "2026-12-27",
         "source_url": "https://fundf10.eastmoney.com/jbgk_159742.html"
       },
       "summary_holding_cost": {
@@ -3701,8 +3701,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:14.200Z",
-      "last_checked_at": "2026-12-26T02:59:14.200Z",
+      "last_success_at": "2026-12-27T02:32:22.772Z",
+      "last_checked_at": "2026-12-27T02:32:22.772Z",
       "quote_source_url": "https://gu.qq.com/sh520520",
       "quote_status": "fresh",
       "stale_age": {
@@ -3720,7 +3720,7 @@
         },
         "measurement_date": null,
         "source_title": "天天基金基金概况：管理费率 + 托管费率 + 销售服务费率",
-        "source_published_date": "2026-12-26",
+        "source_published_date": "2026-12-27",
         "source_url": "https://fundf10.eastmoney.com/jbgk_520520.html"
       },
       "summary_holding_cost": {
@@ -3756,8 +3756,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:14.338Z",
-      "last_checked_at": "2026-12-26T02:59:14.338Z",
+      "last_success_at": "2026-12-27T02:32:22.857Z",
+      "last_checked_at": "2026-12-27T02:32:22.857Z",
       "quote_source_url": "https://gu.qq.com/sh501300",
       "quote_status": "fresh",
       "stale_age": {
@@ -3811,8 +3811,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:13.700Z",
-      "last_checked_at": "2026-12-26T02:59:13.700Z",
+      "last_success_at": "2026-12-27T02:32:22.224Z",
+      "last_checked_at": "2026-12-27T02:32:22.224Z",
       "quote_source_url": "https://gu.qq.com/sz164701",
       "quote_status": "fresh",
       "stale_age": {
@@ -3866,8 +3866,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:10.533Z",
-      "last_checked_at": "2026-12-26T02:59:10.533Z",
+      "last_success_at": "2026-12-27T02:32:19.337Z",
+      "last_checked_at": "2026-12-27T02:32:19.337Z",
       "quote_source_url": "https://gu.qq.com/sz159920",
       "quote_status": "fresh",
       "stale_age": {
@@ -3921,8 +3921,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:12.433Z",
-      "last_checked_at": "2026-12-26T02:59:12.433Z",
+      "last_success_at": "2026-12-27T02:32:20.810Z",
+      "last_checked_at": "2026-12-27T02:32:20.810Z",
       "quote_source_url": "https://gu.qq.com/sz161116",
       "quote_status": "fresh",
       "stale_age": {
@@ -3976,8 +3976,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:14.189Z",
-      "last_checked_at": "2026-12-26T02:59:14.189Z",
+      "last_success_at": "2026-12-27T02:32:22.764Z",
+      "last_checked_at": "2026-12-27T02:32:22.764Z",
       "quote_source_url": "https://gu.qq.com/sh513010",
       "quote_status": "fresh",
       "stale_age": {
@@ -4031,8 +4031,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:14.199Z",
-      "last_checked_at": "2026-12-26T02:59:14.199Z",
+      "last_success_at": "2026-12-27T02:32:22.772Z",
+      "last_checked_at": "2026-12-27T02:32:22.772Z",
       "quote_source_url": "https://gu.qq.com/sh513970",
       "quote_status": "fresh",
       "stale_age": {
@@ -4086,8 +4086,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:14.199Z",
-      "last_checked_at": "2026-12-26T02:59:14.199Z",
+      "last_success_at": "2026-12-27T02:32:22.771Z",
+      "last_checked_at": "2026-12-27T02:32:22.771Z",
       "quote_source_url": "https://gu.qq.com/sh513890",
       "quote_status": "fresh",
       "stale_age": {
@@ -4141,8 +4141,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:14.191Z",
-      "last_checked_at": "2026-12-26T02:59:14.191Z",
+      "last_success_at": "2026-12-27T02:32:22.766Z",
+      "last_checked_at": "2026-12-27T02:32:22.766Z",
       "quote_source_url": "https://gu.qq.com/sh513130",
       "quote_status": "fresh",
       "stale_age": {
@@ -4196,8 +4196,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:14.196Z",
-      "last_checked_at": "2026-12-26T02:59:14.196Z",
+      "last_success_at": "2026-12-27T02:32:22.770Z",
+      "last_checked_at": "2026-12-27T02:32:22.770Z",
       "quote_source_url": "https://gu.qq.com/sh513530",
       "quote_status": "fresh",
       "stale_age": {
@@ -4251,8 +4251,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:10.527Z",
-      "last_checked_at": "2026-12-26T02:59:10.527Z",
+      "last_success_at": "2026-12-27T02:32:19.332Z",
+      "last_checked_at": "2026-12-27T02:32:19.332Z",
       "quote_source_url": "https://gu.qq.com/sz159518",
       "quote_status": "fresh",
       "stale_age": {
@@ -4270,7 +4270,7 @@
         },
         "measurement_date": null,
         "source_title": "天天基金基金概况：管理费率 + 托管费率 + 销售服务费率",
-        "source_published_date": "2026-12-26",
+        "source_published_date": "2026-12-27",
         "source_url": "https://fundf10.eastmoney.com/jbgk_159518.html"
       },
       "summary_holding_cost": {
@@ -4306,8 +4306,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:14.981Z",
-      "last_checked_at": "2026-12-26T02:59:14.981Z",
+      "last_success_at": "2026-12-27T02:32:23.350Z",
+      "last_checked_at": "2026-12-27T02:32:23.350Z",
       "quote_source_url": "https://gu.qq.com/sh510900",
       "quote_status": "fresh",
       "stale_age": {
@@ -4361,8 +4361,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:10.528Z",
-      "last_checked_at": "2026-12-26T02:59:10.528Z",
+      "last_success_at": "2026-12-27T02:32:19.333Z",
+      "last_checked_at": "2026-12-27T02:32:19.333Z",
       "quote_source_url": "https://gu.qq.com/sz159605",
       "quote_status": "fresh",
       "stale_age": {
@@ -4416,8 +4416,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:10.530Z",
-      "last_checked_at": "2026-12-26T02:59:10.530Z",
+      "last_success_at": "2026-12-27T02:32:19.335Z",
+      "last_checked_at": "2026-12-27T02:32:19.335Z",
       "quote_source_url": "https://gu.qq.com/sz159688",
       "quote_status": "fresh",
       "stale_age": {
@@ -4471,8 +4471,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:11.987Z",
-      "last_checked_at": "2026-12-26T02:59:11.987Z",
+      "last_success_at": "2026-12-27T02:32:20.402Z",
+      "last_checked_at": "2026-12-27T02:32:20.402Z",
       "quote_source_url": "https://gu.qq.com/sz160719",
       "quote_status": "fresh",
       "stale_age": {
@@ -4490,7 +4490,7 @@
         },
         "measurement_date": null,
         "source_title": "天天基金基金概况：管理费率 + 托管费率 + 销售服务费率",
-        "source_published_date": "2026-12-26",
+        "source_published_date": "2026-12-27",
         "source_url": "https://fundf10.eastmoney.com/jbgk_160719.html"
       },
       "summary_holding_cost": {
@@ -4526,8 +4526,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:14.192Z",
-      "last_checked_at": "2026-12-26T02:59:14.192Z",
+      "last_success_at": "2026-12-27T02:32:22.766Z",
+      "last_checked_at": "2026-12-27T02:32:22.766Z",
       "quote_source_url": "https://gu.qq.com/sh513210",
       "quote_status": "fresh",
       "stale_age": {
@@ -4581,8 +4581,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:14.199Z",
-      "last_checked_at": "2026-12-26T02:59:14.199Z",
+      "last_success_at": "2026-12-27T02:32:22.772Z",
+      "last_checked_at": "2026-12-27T02:32:22.772Z",
       "quote_source_url": "https://gu.qq.com/sh513950",
       "quote_status": "fresh",
       "stale_age": {
@@ -4636,8 +4636,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:10.527Z",
-      "last_checked_at": "2026-12-26T02:59:10.527Z",
+      "last_success_at": "2026-12-27T02:32:19.332Z",
+      "last_checked_at": "2026-12-27T02:32:19.332Z",
       "quote_source_url": "https://gu.qq.com/sz159519",
       "quote_status": "fresh",
       "stale_age": {
@@ -4691,8 +4691,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:13.843Z",
-      "last_checked_at": "2026-12-26T02:59:13.843Z",
+      "last_success_at": "2026-12-27T02:32:22.706Z",
+      "last_checked_at": "2026-12-27T02:32:22.706Z",
       "quote_source_url": "https://gu.qq.com/sz164705",
       "quote_status": "fresh",
       "stale_age": {
@@ -4746,8 +4746,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:14.200Z",
-      "last_checked_at": "2026-12-26T02:59:14.200Z",
+      "last_success_at": "2026-12-27T02:32:22.773Z",
+      "last_checked_at": "2026-12-27T02:32:22.773Z",
       "quote_source_url": "https://gu.qq.com/sh520570",
       "quote_status": "fresh",
       "stale_age": {
@@ -4801,8 +4801,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:14.200Z",
-      "last_checked_at": "2026-12-26T02:59:14.200Z",
+      "last_success_at": "2026-12-27T02:32:22.773Z",
+      "last_checked_at": "2026-12-27T02:32:22.773Z",
       "quote_source_url": "https://gu.qq.com/sh520590",
       "quote_status": "fresh",
       "stale_age": {
@@ -4856,8 +4856,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:14.191Z",
-      "last_checked_at": "2026-12-26T02:59:14.191Z",
+      "last_success_at": "2026-12-27T02:32:22.766Z",
+      "last_checked_at": "2026-12-27T02:32:22.766Z",
       "quote_source_url": "https://gu.qq.com/sh513170",
       "quote_status": "fresh",
       "stale_age": {
@@ -4911,8 +4911,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:14.200Z",
-      "last_checked_at": "2026-12-26T02:59:14.200Z",
+      "last_success_at": "2026-12-27T02:32:22.773Z",
+      "last_checked_at": "2026-12-27T02:32:22.773Z",
       "quote_source_url": "https://gu.qq.com/sh520830",
       "quote_status": "fresh",
       "stale_age": {
@@ -4930,7 +4930,7 @@
         },
         "measurement_date": null,
         "source_title": "天天基金基金概况：管理费率 + 托管费率 + 销售服务费率",
-        "source_published_date": "2026-12-26",
+        "source_published_date": "2026-12-27",
         "source_url": "https://fundf10.eastmoney.com/jbgk_520830.html"
       },
       "summary_holding_cost": {
@@ -4966,8 +4966,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:14.192Z",
-      "last_checked_at": "2026-12-26T02:59:14.192Z",
+      "last_success_at": "2026-12-27T02:32:22.767Z",
+      "last_checked_at": "2026-12-27T02:32:22.767Z",
       "quote_source_url": "https://gu.qq.com/sh513220",
       "quote_status": "fresh",
       "stale_age": {
@@ -5021,8 +5021,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:10.525Z",
-      "last_checked_at": "2026-12-26T02:59:10.525Z",
+      "last_success_at": "2026-12-27T02:32:19.330Z",
+      "last_checked_at": "2026-12-27T02:32:19.330Z",
       "quote_source_url": "https://gu.qq.com/sz159100",
       "quote_status": "fresh",
       "stale_age": {
@@ -5076,8 +5076,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:12.748Z",
-      "last_checked_at": "2026-12-26T02:59:12.748Z",
+      "last_success_at": "2026-12-27T02:32:21.182Z",
+      "last_checked_at": "2026-12-27T02:32:21.182Z",
       "quote_source_url": "https://gu.qq.com/sz161127",
       "quote_status": "fresh",
       "stale_age": {
@@ -5131,8 +5131,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:14.192Z",
-      "last_checked_at": "2026-12-26T02:59:14.192Z",
+      "last_success_at": "2026-12-27T02:32:22.766Z",
+      "last_checked_at": "2026-12-27T02:32:22.766Z",
       "quote_source_url": "https://gu.qq.com/sh513180",
       "quote_status": "fresh",
       "stale_age": {
@@ -5186,8 +5186,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:14.192Z",
-      "last_checked_at": "2026-12-26T02:59:14.192Z",
+      "last_success_at": "2026-12-27T02:32:22.767Z",
+      "last_checked_at": "2026-12-27T02:32:22.767Z",
       "quote_source_url": "https://gu.qq.com/sh513260",
       "quote_status": "fresh",
       "stale_age": {
@@ -5241,8 +5241,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:11.730Z",
-      "last_checked_at": "2026-12-26T02:59:11.730Z",
+      "last_success_at": "2026-12-27T02:32:20.173Z",
+      "last_checked_at": "2026-12-27T02:32:20.173Z",
       "quote_source_url": "https://gu.qq.com/sz160416",
       "quote_status": "fresh",
       "stale_age": {
@@ -5296,8 +5296,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:10.526Z",
-      "last_checked_at": "2026-12-26T02:59:10.526Z",
+      "last_success_at": "2026-12-27T02:32:19.330Z",
+      "last_checked_at": "2026-12-27T02:32:19.330Z",
       "quote_source_url": "https://gu.qq.com/sz159303",
       "quote_status": "fresh",
       "stale_age": {
@@ -5351,8 +5351,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:14.193Z",
-      "last_checked_at": "2026-12-26T02:59:14.193Z",
+      "last_success_at": "2026-12-27T02:32:22.767Z",
+      "last_checked_at": "2026-12-27T02:32:22.767Z",
       "quote_source_url": "https://gu.qq.com/sh513280",
       "quote_status": "fresh",
       "stale_age": {
@@ -5406,8 +5406,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:14.199Z",
-      "last_checked_at": "2026-12-26T02:59:14.199Z",
+      "last_success_at": "2026-12-27T02:32:22.772Z",
+      "last_checked_at": "2026-12-27T02:32:22.772Z",
       "quote_source_url": "https://gu.qq.com/sh520500",
       "quote_status": "fresh",
       "stale_age": {
@@ -5425,7 +5425,7 @@
         },
         "measurement_date": null,
         "source_title": "天天基金基金概况：管理费率 + 托管费率 + 销售服务费率",
-        "source_published_date": "2026-12-26",
+        "source_published_date": "2026-12-27",
         "source_url": "https://fundf10.eastmoney.com/jbgk_520500.html"
       },
       "summary_holding_cost": {
@@ -5461,8 +5461,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:14.201Z",
-      "last_checked_at": "2026-12-26T02:59:14.201Z",
+      "last_success_at": "2026-12-27T02:32:22.773Z",
+      "last_checked_at": "2026-12-27T02:32:22.773Z",
       "quote_source_url": "https://gu.qq.com/sh520870",
       "quote_status": "fresh",
       "stale_age": {
@@ -5516,8 +5516,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:14.191Z",
-      "last_checked_at": "2026-12-26T02:59:14.191Z",
+      "last_success_at": "2026-12-27T02:32:22.766Z",
+      "last_checked_at": "2026-12-27T02:32:22.766Z",
       "quote_source_url": "https://gu.qq.com/sh513120",
       "quote_status": "fresh",
       "stale_age": {
@@ -5571,8 +5571,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:10.529Z",
-      "last_checked_at": "2026-12-26T02:59:10.529Z",
+      "last_success_at": "2026-12-27T02:32:19.334Z",
+      "last_checked_at": "2026-12-27T02:32:19.334Z",
       "quote_source_url": "https://gu.qq.com/sz159615",
       "quote_status": "fresh",
       "stale_age": {
@@ -5626,8 +5626,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:10.532Z",
-      "last_checked_at": "2026-12-26T02:59:10.532Z",
+      "last_success_at": "2026-12-27T02:32:19.336Z",
+      "last_checked_at": "2026-12-27T02:32:19.336Z",
       "quote_source_url": "https://gu.qq.com/sz159747",
       "quote_status": "fresh",
       "stale_age": {
@@ -5681,8 +5681,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:10.533Z",
-      "last_checked_at": "2026-12-26T02:59:10.533Z",
+      "last_success_at": "2026-12-27T02:32:19.337Z",
+      "last_checked_at": "2026-12-27T02:32:19.337Z",
       "quote_source_url": "https://gu.qq.com/sz159892",
       "quote_status": "fresh",
       "stale_age": {
@@ -5736,8 +5736,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:12.247Z",
-      "last_checked_at": "2026-12-26T02:59:12.247Z",
+      "last_success_at": "2026-12-27T02:32:20.611Z",
+      "last_checked_at": "2026-12-27T02:32:20.611Z",
       "quote_source_url": "https://gu.qq.com/sz160924",
       "quote_status": "fresh",
       "stale_age": {
@@ -5791,8 +5791,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:11.474Z",
-      "last_checked_at": "2026-12-26T02:59:11.474Z",
+      "last_success_at": "2026-12-27T02:32:20.156Z",
+      "last_checked_at": "2026-12-27T02:32:20.156Z",
       "quote_source_url": "https://gu.qq.com/sz160216",
       "quote_status": "fresh",
       "stale_age": {
@@ -5846,8 +5846,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:13.601Z",
-      "last_checked_at": "2026-12-26T02:59:13.601Z",
+      "last_success_at": "2026-12-27T02:32:22.063Z",
+      "last_checked_at": "2026-12-27T02:32:22.063Z",
       "quote_source_url": "https://gu.qq.com/sz163208",
       "quote_status": "fresh",
       "stale_age": {
@@ -5901,8 +5901,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:14.197Z",
-      "last_checked_at": "2026-12-26T02:59:14.197Z",
+      "last_success_at": "2026-12-27T02:32:22.770Z",
+      "last_checked_at": "2026-12-27T02:32:22.770Z",
       "quote_source_url": "https://gu.qq.com/sh513800",
       "quote_status": "fresh",
       "stale_age": {
@@ -5956,8 +5956,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:10.526Z",
-      "last_checked_at": "2026-12-26T02:59:10.526Z",
+      "last_success_at": "2026-12-27T02:32:19.330Z",
+      "last_checked_at": "2026-12-27T02:32:19.330Z",
       "quote_source_url": "https://gu.qq.com/sz159329",
       "quote_status": "fresh",
       "stale_age": {
@@ -6011,8 +6011,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:10.528Z",
-      "last_checked_at": "2026-12-26T02:59:10.528Z",
+      "last_success_at": "2026-12-27T02:32:19.333Z",
+      "last_checked_at": "2026-12-27T02:32:19.333Z",
       "quote_source_url": "https://gu.qq.com/sz159607",
       "quote_status": "fresh",
       "stale_age": {
@@ -6030,7 +6030,7 @@
         },
         "measurement_date": null,
         "source_title": "天天基金基金概况：管理费率 + 托管费率 + 销售服务费率",
-        "source_published_date": "2026-12-26",
+        "source_published_date": "2026-12-27",
         "source_url": "https://fundf10.eastmoney.com/jbgk_159607.html"
       },
       "summary_holding_cost": {
@@ -6066,8 +6066,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:10.532Z",
-      "last_checked_at": "2026-12-26T02:59:10.532Z",
+      "last_success_at": "2026-12-27T02:32:19.337Z",
+      "last_checked_at": "2026-12-27T02:32:19.337Z",
       "quote_source_url": "https://gu.qq.com/sz159850",
       "quote_status": "fresh",
       "stale_age": {
@@ -6121,8 +6121,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:13.420Z",
-      "last_checked_at": "2026-12-26T02:59:13.420Z",
+      "last_success_at": "2026-12-27T02:32:21.896Z",
+      "last_checked_at": "2026-12-27T02:32:21.896Z",
       "quote_source_url": "https://gu.qq.com/sz162415",
       "quote_status": "fresh",
       "stale_age": {
@@ -6176,8 +6176,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:14.085Z",
-      "last_checked_at": "2026-12-26T02:59:14.085Z",
+      "last_success_at": "2026-12-27T02:32:22.545Z",
+      "last_checked_at": "2026-12-27T02:32:22.545Z",
       "quote_source_url": "https://gu.qq.com/sz165513",
       "quote_status": "fresh",
       "stale_age": {
@@ -6195,7 +6195,7 @@
         },
         "measurement_date": null,
         "source_title": "天天基金基金概况：管理费率 + 托管费率 + 销售服务费率",
-        "source_published_date": "2026-12-22",
+        "source_published_date": "2026-12-27",
         "source_url": "https://fundf10.eastmoney.com/jbgk_165513.html"
       },
       "summary_holding_cost": {
@@ -6231,8 +6231,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:14.981Z",
-      "last_checked_at": "2026-12-26T02:59:14.981Z",
+      "last_success_at": "2026-12-27T02:32:23.350Z",
+      "last_checked_at": "2026-12-27T02:32:23.350Z",
       "quote_source_url": "https://gu.qq.com/sz158042",
       "quote_status": "fresh",
       "stale_age": {
@@ -6286,8 +6286,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:14.194Z",
-      "last_checked_at": "2026-12-26T02:59:14.194Z",
+      "last_success_at": "2026-12-27T02:32:22.768Z",
+      "last_checked_at": "2026-12-27T02:32:22.768Z",
       "quote_source_url": "https://gu.qq.com/sh513380",
       "quote_status": "fresh",
       "stale_age": {
@@ -6341,8 +6341,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:10.531Z",
-      "last_checked_at": "2026-12-26T02:59:10.531Z",
+      "last_success_at": "2026-12-27T02:32:19.336Z",
+      "last_checked_at": "2026-12-27T02:32:19.336Z",
       "quote_source_url": "https://gu.qq.com/sz159740",
       "quote_status": "fresh",
       "stale_age": {
@@ -6396,8 +6396,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:10.528Z",
-      "last_checked_at": "2026-12-26T02:59:10.528Z",
+      "last_success_at": "2026-12-27T02:32:19.332Z",
+      "last_checked_at": "2026-12-27T02:32:19.332Z",
       "quote_source_url": "https://gu.qq.com/sz159557",
       "quote_status": "fresh",
       "stale_age": {
@@ -6415,7 +6415,7 @@
         },
         "measurement_date": null,
         "source_title": "天天基金基金概况：管理费率 + 托管费率 + 销售服务费率",
-        "source_published_date": "2026-12-26",
+        "source_published_date": "2026-12-27",
         "source_url": "https://fundf10.eastmoney.com/jbgk_159557.html"
       },
       "summary_holding_cost": {
@@ -6451,8 +6451,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:14.190Z",
-      "last_checked_at": "2026-12-26T02:59:14.190Z",
+      "last_success_at": "2026-12-27T02:32:22.765Z",
+      "last_checked_at": "2026-12-27T02:32:22.765Z",
       "quote_source_url": "https://gu.qq.com/sh513060",
       "quote_status": "fresh",
       "stale_age": {
@@ -6470,7 +6470,7 @@
         },
         "measurement_date": null,
         "source_title": "天天基金基金概况：管理费率 + 托管费率 + 销售服务费率",
-        "source_published_date": "2026-12-26",
+        "source_published_date": "2026-12-27",
         "source_url": "https://fundf10.eastmoney.com/jbgk_513060.html"
       },
       "summary_holding_cost": {
@@ -6506,8 +6506,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:11.725Z",
-      "last_checked_at": "2026-12-26T02:59:11.725Z",
+      "last_success_at": "2026-12-27T02:32:20.174Z",
+      "last_checked_at": "2026-12-27T02:32:20.174Z",
       "quote_source_url": "https://gu.qq.com/sz160140",
       "quote_status": "fresh",
       "stale_age": {
@@ -6561,8 +6561,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:13.467Z",
-      "last_checked_at": "2026-12-26T02:59:13.467Z",
+      "last_success_at": "2026-12-27T02:32:21.995Z",
+      "last_checked_at": "2026-12-27T02:32:21.995Z",
       "quote_source_url": "https://gu.qq.com/sz162719",
       "quote_status": "fresh",
       "stale_age": {
@@ -6616,8 +6616,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:12.200Z",
-      "last_checked_at": "2026-12-26T02:59:12.200Z",
+      "last_success_at": "2026-12-27T02:32:20.597Z",
+      "last_checked_at": "2026-12-27T02:32:20.597Z",
       "quote_source_url": "https://gu.qq.com/sz160723",
       "quote_status": "fresh",
       "stale_age": {
@@ -6635,7 +6635,7 @@
         },
         "measurement_date": null,
         "source_title": "天天基金基金概况：管理费率 + 托管费率 + 销售服务费率",
-        "source_published_date": "2026-12-26",
+        "source_published_date": "2026-12-27",
         "source_url": "https://fundf10.eastmoney.com/jbgk_160723.html"
       },
       "summary_holding_cost": {
@@ -6671,8 +6671,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:14.189Z",
-      "last_checked_at": "2026-12-26T02:59:14.189Z",
+      "last_success_at": "2026-12-27T02:32:22.652Z",
+      "last_checked_at": "2026-12-27T02:32:22.652Z",
       "quote_source_url": "https://gu.qq.com/sh501018",
       "quote_status": "fresh",
       "stale_age": {
@@ -6726,8 +6726,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:11.967Z",
-      "last_checked_at": "2026-12-26T02:59:11.967Z",
+      "last_success_at": "2026-12-27T02:32:20.387Z",
+      "last_checked_at": "2026-12-27T02:32:20.387Z",
       "quote_source_url": "https://gu.qq.com/sz160717",
       "quote_status": "fresh",
       "stale_age": {
@@ -6745,7 +6745,7 @@
         },
         "measurement_date": null,
         "source_title": "天天基金基金概况：管理费率 + 托管费率 + 销售服务费率",
-        "source_published_date": "2026-12-26",
+        "source_published_date": "2026-12-27",
         "source_url": "https://fundf10.eastmoney.com/jbgk_160717.html"
       },
       "summary_holding_cost": {
@@ -6781,8 +6781,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:14.196Z",
-      "last_checked_at": "2026-12-26T02:59:14.196Z",
+      "last_success_at": "2026-12-27T02:32:22.770Z",
+      "last_checked_at": "2026-12-27T02:32:22.770Z",
       "quote_source_url": "https://gu.qq.com/sh513580",
       "quote_status": "fresh",
       "stale_age": {
@@ -6836,8 +6836,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:10.531Z",
-      "last_checked_at": "2026-12-26T02:59:10.531Z",
+      "last_success_at": "2026-12-27T02:32:19.335Z",
+      "last_checked_at": "2026-12-27T02:32:19.335Z",
       "quote_source_url": "https://gu.qq.com/sz159699",
       "quote_status": "fresh",
       "stale_age": {
@@ -6891,8 +6891,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:13.176Z",
-      "last_checked_at": "2026-12-26T02:59:13.176Z",
+      "last_success_at": "2026-12-27T02:32:21.613Z",
+      "last_checked_at": "2026-12-27T02:32:21.613Z",
       "quote_source_url": "https://gu.qq.com/sz161815",
       "quote_status": "fresh",
       "stale_age": {
@@ -6946,8 +6946,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:14.194Z",
-      "last_checked_at": "2026-12-26T02:59:14.194Z",
+      "last_success_at": "2026-12-27T02:32:22.768Z",
+      "last_checked_at": "2026-12-27T02:32:22.768Z",
       "quote_source_url": "https://gu.qq.com/sh513330",
       "quote_status": "fresh",
       "stale_age": {
@@ -7001,8 +7001,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:12.920Z",
-      "last_checked_at": "2026-12-26T02:59:12.920Z",
+      "last_success_at": "2026-12-27T02:32:21.263Z",
+      "last_checked_at": "2026-12-27T02:32:21.263Z",
       "quote_source_url": "https://gu.qq.com/sz161129",
       "quote_status": "fresh",
       "stale_age": {
@@ -7056,8 +7056,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:10.525Z",
-      "last_checked_at": "2026-12-26T02:59:10.525Z",
+      "last_success_at": "2026-12-27T02:32:19.330Z",
+      "last_checked_at": "2026-12-27T02:32:19.330Z",
       "quote_source_url": "https://gu.qq.com/sz159202",
       "quote_status": "fresh",
       "stale_age": {
@@ -7111,8 +7111,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:10.531Z",
-      "last_checked_at": "2026-12-26T02:59:10.531Z",
+      "last_success_at": "2026-12-27T02:32:19.336Z",
+      "last_checked_at": "2026-12-27T02:32:19.336Z",
       "quote_source_url": "https://gu.qq.com/sz159741",
       "quote_status": "fresh",
       "stale_age": {
@@ -7130,7 +7130,7 @@
         },
         "measurement_date": null,
         "source_title": "天天基金基金概况：管理费率 + 托管费率 + 销售服务费率",
-        "source_published_date": "2026-12-26",
+        "source_published_date": "2026-12-27",
         "source_url": "https://fundf10.eastmoney.com/jbgk_159741.html"
       },
       "summary_holding_cost": {
@@ -7166,8 +7166,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:13.940Z",
-      "last_checked_at": "2026-12-26T02:59:13.940Z",
+      "last_success_at": "2026-12-27T02:32:22.447Z",
+      "last_checked_at": "2026-12-27T02:32:22.447Z",
       "quote_source_url": "https://gu.qq.com/sz164906",
       "quote_status": "fresh",
       "stale_age": {
@@ -7221,8 +7221,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:10.532Z",
-      "last_checked_at": "2026-12-26T02:59:10.532Z",
+      "last_success_at": "2026-12-27T02:32:19.336Z",
+      "last_checked_at": "2026-12-27T02:32:19.336Z",
       "quote_source_url": "https://gu.qq.com/sz159750",
       "quote_status": "fresh",
       "stale_age": {
@@ -7276,8 +7276,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:14.201Z",
-      "last_checked_at": "2026-12-26T02:59:14.201Z",
+      "last_success_at": "2026-12-27T02:32:22.774Z",
+      "last_checked_at": "2026-12-27T02:32:22.774Z",
       "quote_source_url": "https://gu.qq.com/sh520920",
       "quote_status": "fresh",
       "stale_age": {
@@ -7331,8 +7331,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:15.223Z",
-      "last_checked_at": "2026-12-26T02:59:15.223Z",
+      "last_success_at": "2026-12-27T02:32:23.560Z",
+      "last_checked_at": "2026-12-27T02:32:23.560Z",
       "quote_source_url": "https://gu.qq.com/sz160125",
       "quote_status": "fresh",
       "stale_age": {
@@ -7386,8 +7386,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:10.530Z",
-      "last_checked_at": "2026-12-26T02:59:10.530Z",
+      "last_success_at": "2026-12-27T02:32:19.335Z",
+      "last_checked_at": "2026-12-27T02:32:19.335Z",
       "quote_source_url": "https://gu.qq.com/sz159687",
       "quote_status": "fresh",
       "stale_age": {
@@ -7441,8 +7441,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:14.190Z",
-      "last_checked_at": "2026-12-26T02:59:14.190Z",
+      "last_success_at": "2026-12-27T02:32:22.765Z",
+      "last_checked_at": "2026-12-27T02:32:22.765Z",
       "quote_source_url": "https://gu.qq.com/sh513050",
       "quote_status": "fresh",
       "stale_age": {
@@ -7496,8 +7496,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:13.220Z",
-      "last_checked_at": "2026-12-26T02:59:13.220Z",
+      "last_success_at": "2026-12-27T02:32:21.691Z",
+      "last_checked_at": "2026-12-27T02:32:21.691Z",
       "quote_source_url": "https://gu.qq.com/sz161831",
       "quote_status": "fresh",
       "stale_age": {
@@ -7551,8 +7551,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:13.348Z",
-      "last_checked_at": "2026-12-26T02:59:13.348Z",
+      "last_success_at": "2026-12-27T02:32:21.824Z",
+      "last_checked_at": "2026-12-27T02:32:21.824Z",
       "quote_source_url": "https://gu.qq.com/sz162411",
       "quote_status": "fresh",
       "stale_age": {
@@ -7606,8 +7606,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:10.532Z",
-      "last_checked_at": "2026-12-26T02:59:10.532Z",
+      "last_success_at": "2026-12-27T02:32:19.337Z",
+      "last_checked_at": "2026-12-27T02:32:19.337Z",
       "quote_source_url": "https://gu.qq.com/sz159822",
       "quote_status": "fresh",
       "stale_age": {
@@ -7661,8 +7661,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:13.936Z",
-      "last_checked_at": "2026-12-26T02:59:13.936Z",
+      "last_success_at": "2026-12-27T02:32:22.332Z",
+      "last_checked_at": "2026-12-27T02:32:22.332Z",
       "quote_source_url": "https://gu.qq.com/sz164824",
       "quote_status": "fresh",
       "stale_age": {
@@ -7716,8 +7716,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:12.502Z",
-      "last_checked_at": "2026-12-26T02:59:12.502Z",
+      "last_success_at": "2026-12-27T02:32:20.822Z",
+      "last_checked_at": "2026-12-27T02:32:20.822Z",
       "quote_source_url": "https://gu.qq.com/sz161124",
       "quote_status": "fresh",
       "stale_age": {
@@ -7771,8 +7771,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:13.115Z",
-      "last_checked_at": "2026-12-26T02:59:13.115Z",
+      "last_success_at": "2026-12-27T02:32:21.487Z",
+      "last_checked_at": "2026-12-27T02:32:21.487Z",
       "quote_source_url": "https://gu.qq.com/sz161229",
       "quote_status": "fresh",
       "stale_age": {
@@ -7826,8 +7826,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:12.385Z",
-      "last_checked_at": "2026-12-26T02:59:12.385Z",
+      "last_success_at": "2026-12-27T02:32:20.976Z",
+      "last_checked_at": "2026-12-27T02:32:20.976Z",
       "quote_source_url": "https://gu.qq.com/sz160644",
       "quote_status": "fresh",
       "stale_age": {
@@ -7881,8 +7881,8 @@
       "quote_source": "tencent",
       "adapter_version": "tencent-1",
       "quote_delay_minutes": null,
-      "last_success_at": "2026-12-26T02:59:13.666Z",
-      "last_checked_at": "2026-12-26T02:59:13.666Z",
+      "last_success_at": "2026-12-27T02:32:22.115Z",
+      "last_checked_at": "2026-12-27T02:32:22.115Z",
       "quote_source_url": "https://gu.qq.com/sz164212",
       "quote_status": "fresh",
       "stale_age": {

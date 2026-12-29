@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "run_date": "2026-12-28",
+  "run_date": "2026-12-29",
   "holder_report_date": "2026-06-30",
   "candidate_codes": [
     "000041",
@@ -327,33 +327,27 @@
       "ranking_list": "global_supplement"
     },
     {
-      "code": "016970",
-      "name": "华夏恒生生物科技ETF发起式联接(QDII)A",
-      "rank": 6,
-      "ranking_list": "global_supplement"
-    },
-    {
       "code": "019415",
       "name": "南方港股医药行业混合发起(QDII)A",
-      "rank": 7,
+      "rank": 6,
       "ranking_list": "global_supplement"
     },
     {
       "code": "016664",
       "name": "天弘全球高端制造混合(QDII)A",
-      "rank": 8,
+      "rank": 7,
       "ranking_list": "global_supplement"
     },
     {
-      "code": "018078",
-      "name": "南方恒生生物科技ETF发起联接(QDII)A",
-      "rank": 9,
+      "code": "016970",
+      "name": "华夏恒生生物科技ETF发起式联接(QDII)A",
+      "rank": 8,
       "ranking_list": "global_supplement"
     },
     {
       "code": "019155",
       "name": "易方达全球配置混合(QDII)A(人民币)",
-      "rank": 10,
+      "rank": 9,
       "ranking_list": "global_supplement"
     }
   ]

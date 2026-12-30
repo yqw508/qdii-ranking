@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "run_date": "2026-12-29",
+  "run_date": "2026-12-30",
   "holder_report_date": "2026-06-30",
   "candidate_codes": [
     "000041",
@@ -102,7 +102,6 @@
     "019102",
     "019155",
     "019172",
-    "019265",
     "019415",
     "019441",
     "019454",
@@ -327,14 +326,14 @@
       "ranking_list": "global_supplement"
     },
     {
-      "code": "019415",
-      "name": "南方港股医药行业混合发起(QDII)A",
+      "code": "016664",
+      "name": "天弘全球高端制造混合(QDII)A",
       "rank": 6,
       "ranking_list": "global_supplement"
     },
     {
-      "code": "016664",
-      "name": "天弘全球高端制造混合(QDII)A",
+      "code": "019415",
+      "name": "南方港股医药行业混合发起(QDII)A",
       "rank": 7,
       "ranking_list": "global_supplement"
     },
